@@ -1,0 +1,10 @@
+D:\C#\tetris\tetris\tetris\bin\Debug\tetris.exe.config
+D:\C#\tetris\tetris\tetris\bin\Debug\tetris.exe
+D:\C#\tetris\tetris\tetris\bin\Debug\tetris.pdb
+D:\C#\tetris\tetris\tetris\obj\Debug\tetris.Form1.resources
+D:\C#\tetris\tetris\tetris\obj\Debug\tetris.Properties.Resources.resources
+D:\C#\tetris\tetris\tetris\obj\Debug\tetris.csproj.GenerateResource.cache
+D:\C#\tetris\tetris\tetris\obj\Debug\tetris.csproj.CoreCompileInputs.cache
+D:\C#\tetris\tetris\tetris\obj\Debug\tetris.exe
+D:\C#\tetris\tetris\tetris\obj\Debug\tetris.pdb
+D:\C#\tetris\tetris\tetris\obj\Debug\tetris.csproj.AssemblyReference.cache
